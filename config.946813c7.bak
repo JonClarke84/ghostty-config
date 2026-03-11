@@ -1,0 +1,8 @@
+theme = catppuccin mocha
+font-size=18
+window-width=200
+window-height=50
+
+keybind = ctrl+k=clear_screen
+keybind = ctrl+f=toggle_fullscreen
+
